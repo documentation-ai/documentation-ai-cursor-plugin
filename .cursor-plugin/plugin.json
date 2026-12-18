@@ -8,7 +8,7 @@
     "email": "support@documentation.ai"
   },
   "homepage": "https://documentation.ai/docs/ai/authoring-mcp-server",
-  "repository": "https://github.com/documentation-ai/documentation-ai-plugin",
+  "repository": "https://github.com/documentation-ai/documentation-ai-cursor-plugin",
   "license": "MIT",
   "keywords": ["documentation-ai", "documentation", "knowledge base", "help center", "api reference", "mdx"],
   "logo": "assets/logo.png",
