@@ -1,0 +1,16 @@
+{
+  "name": "documentation-ai",
+  "displayName": "Documentation.AI",
+  "version": "1.0.0",
+  "description": "Write, edit and publish your Documentation.AI docs, knowledge bases, help centers and API references, and search the Documentation.AI docs.",
+  "author": {
+    "name": "Documentation.AI",
+    "email": "support@documentation.ai"
+  },
+  "homepage": "https://documentation.ai/docs/ai/authoring-mcp-server",
+  "repository": "https://github.com/documentation-ai/documentation-ai-plugin",
+  "license": "MIT",
+  "keywords": ["documentation-ai", "documentation", "knowledge base", "help center", "api reference", "mdx"],
+  "logo": "assets/logo.png",
+  "skills": "./skills/"
+}
