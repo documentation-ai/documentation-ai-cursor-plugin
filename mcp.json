@@ -1,10 +1,5 @@
 {
   "mcpServers": {
-    "documentation-ai": {
-      "url": "https://api.documentation.ai/mcp"
-    },
-    "documentation-ai-docs": {
-      "url": "https://documentation.ai/docs/_mcp"
-    }
+    "documentation-ai": { "url": "https://api.documentation.ai/mcp" }
   }
 }

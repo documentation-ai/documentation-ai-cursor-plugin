@@ -1,14 +1,15 @@
 # Documentation.AI plugin for Grok Build
 
-The Documentation.AI plugin connects Grok Build (formerly Cursor) to your [Documentation.AI](https://documentation.ai) projects. Ask the agent to write, edit, reorganize and publish your product docs, knowledge base, help center or API reference, and to look up how Documentation.AI works.
+The Documentation.AI plugin connects Grok Build (formerly Cursor) to your [Documentation.AI](https://documentation.ai) projects. Ask the agent to write, edit, reorganize and publish your product docs, knowledge base, help center or API reference.
 
 ## What it adds
 
 | Part | What it does | Sign-in |
 | --- | --- | --- |
-| `documentation-ai`: the [Authoring MCP Server](https://documentation.ai/docs/ai/authoring-mcp-server) | Reads, edits and publishes your projects: pages, `documentation.json`, images and files, and working versions | Your Documentation.AI account |
-| `documentation-ai-docs`: the [Reader MCP Server](https://documentation.ai/docs/ai/reader-mcp-server) of the Documentation.AI docs | Searches and reads the Documentation.AI documentation | None |
+| `documentation-ai`: the [Authoring MCP Server](https://documentation.ai/docs/ai/authoring-mcp-server) | Reads, edits and publishes your projects: pages, `documentation.json`, images and files, and working versions. It also looks up the current component and `documentation.json` syntax | Your Documentation.AI account |
 | **Update documentation** skill | Finds the project, puts larger changes on a separate working version, shows you the diff, and publishes only after you agree | None |
+
+To search the Documentation.AI docs themselves from Grok Build, add the [Reader MCP Server](https://documentation.ai/docs/ai/reader-mcp-server) to your own `mcp.json` as shown in [Using Cursor](https://documentation.ai/docs/write-and-publish/cursor); it is public and needs no sign-in.
 
 ## Install
 
@@ -36,10 +37,9 @@ Page and `documentation.json` edits appear as unpublished changes in the same We
 
 ## Network endpoints and credentials
 
-The plugin holds no code, scripts or hooks. It connects to two servers:
+The plugin holds no code, scripts or hooks. It connects to one server:
 
 - `https://api.documentation.ai/mcp`: the Authoring MCP Server. Sign-in is OAuth 2.1 with PKCE through `https://clerk.documentation.ai`. Grok Build keeps the tokens; the plugin stores none.
-- `https://documentation.ai/docs/_mcp`: the Reader MCP Server of the Documentation.AI docs. It is public and needs no credentials.
 
 ## Support
 

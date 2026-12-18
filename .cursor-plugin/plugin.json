@@ -2,7 +2,7 @@
   "name": "documentation-ai",
   "displayName": "Documentation.AI",
   "version": "1.0.0",
-  "description": "Write, edit and publish your Documentation.AI docs, knowledge bases, help centers and API references, and search the Documentation.AI docs.",
+  "description": "Write, edit and publish your Documentation.AI docs, knowledge bases, help centers and API references.",
   "author": {
     "name": "Documentation.AI",
     "email": "support@documentation.ai"
